@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ministries & Sermons | GracePoint Youth Fellowship</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">GracePoint 🕊️</a>
+      <button id="nav-toggle" aria-label="Toggle Navigation">☰</button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="index.html">Home & Events</a></li>
+        <li><a href="ministries.html" class="active">Ministries & Sermons</a></li>
+        <li><button id="theme-btn" class="btn-theme">🌙 Night Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrapper">
+    <section class="page-intro">
+      <h1>🤝 Serve Teams & Recent Messages</h1>
+      <p>Explore a department to serve in or catch up on recent Sunday sermon notes.</p>
+
+      <div class="filter-controls" role="group" aria-label="Filter items by category">
+        <button class="filter-btn active" data-category="all">Show All</button>
+        <button class="filter-btn" data-category="ministry">Service Teams</button>
+        <button class="filter-btn" data-category="sermon">Sermon Notes</button>
+      </div>
+    </section>
+
+    <section class="card-grid" id="directory-grid">
+      <article class="card directory-item" data-category="ministry">
+        <span class="pill teal">Service Team</span>
+        <h3>Choir & Worship Team</h3>
+        <p><strong>Rehearsals:</strong> Saturdays at 4:00 PM</p>
+        <p>Vocalists and instrumentalists leading the congregation into heartfelt worship.</p>
+      </article>
+
+      <article class="card directory-item" data-category="ministry">
+        <span class="pill teal">Service Team</span>
+        <h3>Media & Technical Crew</h3>
+        <p><strong>Rehearsals:</strong> Sundays at 7:30 AM</p>
+        <p>Managing sound engineering, livestreaming, photography, and presentation slides.</p>
+      </article>
+
+      <article class="card directory-item" data-category="ministry">
+        <span class="pill teal">Service Team</span>
+        <h3>Ushering & Hospitality</h3>
+        <p><strong>Meetup:</strong> Sundays at 7:45 AM</p>
+        <p>Welcoming first-time guests, assisting with seating, and ensuring a warm atmosphere.</p>
+      </article>
+
+      <article class="card directory-item" data-category="sermon">
+        <span class="pill gold">Sermon Series</span>
+        <h3>Faith Under Pressure</h3>
+        <p><strong>Speaker:</strong> Pastor Daniel Mensah</p>
+        <p><strong>Scripture:</strong> James 1:2–8 — Building resilience and trust during challenging seasons.</p>
+      </article>
+
+      <article class="card directory-item" data-category="sermon">
+        <span class="pill gold">Sermon Series</span>
+        <h3>Purpose in Your Prime</h3>
+        <p><strong>Speaker:</strong> Minister Efua Owusu</p>
+        <p><strong>Scripture:</strong> 1 Timothy 4:12 — Leading by example in integrity, diligence, and love.</p>
+      </article>
+
+      <article class="card directory-item" data-category="sermon">
+        <span class="pill gold">Sermon Series</span>
+        <h3>The Power of Community</h3>
+        <p><strong>Speaker:</strong> Pastor Daniel Mensah</p>
+        <p><strong>Scripture:</strong> Hebrews 10:24–25 — Why walking alongside fellow believers matters.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 GracePoint Youth Fellowship. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

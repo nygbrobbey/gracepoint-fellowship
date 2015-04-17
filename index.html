@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GracePoint Youth Fellowship | Welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">GracePoint 🕊️</a>
+      <button id="nav-toggle" aria-label="Toggle Navigation">☰</button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="index.html" class="active">Home & Events</a></li>
+        <li><a href="ministries.html">Ministries & Sermons</a></li>
+        <li><button id="theme-btn" class="btn-theme">🌙 Night Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrapper">
+    <section class="banner">
+      <div class="banner-content">
+        <span class="tag">Youth & Young Adults Ministry</span>
+        <h1>Growing Together in Faith, Purpose & Community</h1>
+        <p>Join us every Sunday morning and Wednesday evening for uplifting worship, practical Bible study, and genuine fellowship.</p>
+        <a href="#connect-section" class="btn-main">Plan Your Visit</a>
+      </div>
+      <img src="hero.jpg" alt="hero.jpg" class="banner-img">
+    </section>
+
+    <section class="section-block">
+      <h2>📅 Weekly Services & Upcoming Gatherings</h2>
+      <div class="card-grid">
+        <article class="card">
+          <span class="pill gold">Every Sunday</span>
+          <h3>Main Celebration Service</h3>
+          <p><strong>Time:</strong> 8:30 AM – 10:45 AM</p>
+          <p><strong>Venue:</strong> Main Auditorium, Ayeduase Road</p>
+          <p>Vibrant praise, worship, and an encouraging message for students and young professionals.</p>
+        </article>
+
+        <article class="card">
+          <span class="pill teal">Wednesdays</span>
+          <h3>Midweek Bible Study</h3>
+          <p><strong>Time:</strong> 6:00 PM – 7:30 PM</p>
+          <p><strong>Venue:</strong> Fellowship Hall B</p>
+          <p>Interactive small-group discussions focused on applying scripture to daily life and academics.</p>
+        </article>
+
+        <article class="card">
+          <span class="pill coral">Special Event</span>
+          <h3>End-of-Year Thanksgiving Night</h3>
+          <p><strong>Date:</strong> Friday, December 26, 2026</p>
+          <p><strong>Time:</strong> 5:30 PM Prompt</p>
+          <p>An evening of testimonies, acoustic worship, and shared refreshments.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="connect-section" class="form-container">
+      <h2>🙏 Prayer Request & New Member Connect</h2>
+      <p>Visiting for the first time or need our prayer team to stand with you? Fill out the form below.</p>
+
+      <form id="fellowship-form" class="fellowship-form" novalidate>
+        <div class="input-group">
+          <label for="member-name">Your Full Name</label>
+          <input type="text" id="member-name" name="member-name" placeholder="e.g., Ama Serwaa" required>
+        </div>
+
+        <div class="input-group">
+          <label for="member-phone">Phone / WhatsApp Number</label>
+          <input type="tel" id="member-phone" name="member-phone" placeholder="e.g., 0244123456" required>
+        </div>
+
+        <div class="input-group">
+          <label for="request-type">How Can We Help?</label>
+          <select id="request-type" name="request-type">
+            <option value="visit">I am planning a Sunday visit</option>
+            <option value="prayer">Submit a prayer request</option>
+            <option value="join">Join a service department</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="message-box">Your Message or Prayer Point</label>
+          <textarea id="message-box" name="message-box" rows="4" placeholder="Write your message or prayer request here..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-main">Send Message</button>
+        <p id="status-msg" class="status-msg" role="alert"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 GracePoint Youth Fellowship. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
